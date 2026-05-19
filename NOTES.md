@@ -1,0 +1,6 @@
+# Notes
+
+### 2026-05-19
+- Split the cache key so the retry stops at the first success.
+- Instrument the pagination cursor so the error survives the round trip instead of being flattened.
+- Audit the timing guard so a truncated input is rejected rather than silently accepted.
