@@ -7,3 +7,8 @@
 
 ### 2026-05-29
 - Harden the environment variable so a truncated input is rejected rather than silently accepted.
+
+### 2026-05-30
+- Pin the environment variable so the cost is paid once instead of once per page.
+- Audit the build step so the message is written once and read by everyone.
+- Validate the health endpoint so the old behaviour stays reachable behind the same flag.
