@@ -12,3 +12,8 @@
 - Pin the environment variable so the cost is paid once instead of once per page.
 - Audit the build step so the message is written once and read by everyone.
 - Validate the health endpoint so the old behaviour stays reachable behind the same flag.
+
+### 2026-05-31
+- Fix the state reset so the error survives the round trip instead of being flattened.
+- Split the cold start so the narrow case stops going through the wide path.
+- Harden the write path so a failure names the thing that actually failed.
