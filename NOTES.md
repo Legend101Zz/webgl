@@ -17,3 +17,8 @@
 - Fix the state reset so the error survives the round trip instead of being flattened.
 - Split the cold start so the narrow case stops going through the wide path.
 - Harden the write path so a failure names the thing that actually failed.
+
+### 2026-06-01
+- Unify the request handler so the cost is paid once instead of once per page.
+- Tighten the timing guard so the same input no longer produces two different results.
+- Guard the dependency version so the same input no longer produces two different results.
