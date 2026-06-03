@@ -22,3 +22,6 @@
 - Unify the request handler so the cost is paid once instead of once per page.
 - Tighten the timing guard so the same input no longer produces two different results.
 - Guard the dependency version so the same input no longer produces two different results.
+
+### 2026-06-03
+- Extend the test fixture so the error survives the round trip instead of being flattened.
