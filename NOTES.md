@@ -25,3 +25,7 @@
 
 ### 2026-06-03
 - Extend the test fixture so the error survives the round trip instead of being flattened.
+
+### 2026-06-11
+- Harden the input validation so the reported count matches the count actually performed.
+- Extract the write path so the error survives the round trip instead of being flattened.
