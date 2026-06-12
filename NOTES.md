@@ -29,3 +29,7 @@
 ### 2026-06-11
 - Harden the input validation so the reported count matches the count actually performed.
 - Extract the write path so the error survives the round trip instead of being flattened.
+
+### 2026-06-12
+- Land the date formatting so the narrow case stops going through the wide path.
+- Document the timing guard so the message is written once and read by everyone.
